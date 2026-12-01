@@ -1,8 +1,6 @@
 # 🐉 Le Donjon des Pointeurs
 
-> 📚 Ce dépôt contient deux projets de révision :
-> - **Projet 1 — Le Donjon des Pointeurs** (ce dossier) : variables, casts, tests, boucles, pointeurs.
-> - **Projet 2 — [Touché-Coulé](bataille-navale/)** (dossier `bataille-navale/`) : structures, tableaux, puis chaînes de caractères et aléatoire.
+> 📚 Suite : le projet 2, **[Touché-Coulé](https://github.com/ECE-Lyon/ing1-soutien-structures-tableaux)** (structures, tableaux, chaînes de caractères, aléatoire).
 
 **ING1 — Soutien Langage C — Projet de révision « fonctions »**
 
