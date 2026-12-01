@@ -2,6 +2,7 @@
 *.o
 *.exe
 jeu
+bataille
 tests
 !tests/
 build/
